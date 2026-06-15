@@ -78,7 +78,7 @@ export default function AboutPage() {
                 <FaGraduationCap className="text-primary mr-3" />
                 <div>
                   <div className="text-sm text-gray-400">Education</div>
-                  <div className="font-semibold">MBA (Marketing)</div>
+                  <div className="font-semibold">MBA, BCA</div>
                 </div>
               </div>
             </div>
